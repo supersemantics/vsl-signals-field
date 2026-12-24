@@ -1,5 +1,7 @@
 # Signals Field
 
+> **This repo has moved.** Node, Field and Cluster are now one package: **[vsl-signals](https://github.com/supersemantics/vsl-signals)**. This one gets no more updates. The [changelog](https://github.com/supersemantics/vsl-signals/blob/main/CHANGELOG.md) shows how to switch.
+
 One set of shared rules around several agents.
 
 Each agent is a [Signals Node](https://github.com/supersemantics/vsl-signals-node) with its own rules file. A Field wraps them: one memory, one ledger, and its own rules, limits, holds and people on top. **A Field only adds. Nothing in an agent's own file can loosen it.**
